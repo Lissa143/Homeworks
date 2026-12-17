@@ -1,0 +1,13 @@
+ README.md                       | 25 [32m++++++[m[31m------[m
+ src/App.tsx                     | 87 [32m+++++++++++++++++++++++++++++++++++++++[m[31m--[m
+ src/components/Navigation.tsx   | 35 [32m+++++++++++++++++[m
+ src/components/ProductCard.tsx  | 39 [32m++++++++++++++++++[m
+ src/components/ProductList.tsx  | 23 [32m+++++++++++[m
+ src/components/RequestState.tsx | 19 [32m+++++++++[m
+ src/components/SearchForm.tsx   | 57 [32m+++++++++++++++++++++++++++[m
+ src/pages/CatalogPage.tsx       | 41 [32m+++++++++++++++++++[m
+ src/pages/FavoritesPage.tsx     | 34 [32m++++++++++++++++[m
+ src/pages/NotFoundPage.tsx      | 16 [32m++++++++[m
+ src/pages/ProductPage.tsx       | 65 [32m++++++++++++++++++++++++++++++[m
+ src/types.ts                    | 13 [32m++++++[m
+ 12 files changed, 436 insertions(+), 18 deletions(-)
